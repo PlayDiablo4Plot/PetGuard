@@ -1,0 +1,9 @@
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+logs_info.log
+journal.csv
+zone.json
+snapshots/
